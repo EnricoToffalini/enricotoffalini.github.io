@@ -35,13 +35,14 @@ website:
       - href: https://enricotoffalini.github.io/blog/
         text: Blog
         target: _blank
-      - href: https://enricotoffalini.github.io/rubricaDPG/
-        text: rubricaDPG
-        target: _blank
       - href: CV.qmd
         text: CV
       - href: contact.qmd
         text: contact
+      - href: https://enricotoffalini.github.io/rubricaDPG/
+        text: rubricaDPG
+        target: _blank
+
 
 format:
   html:
