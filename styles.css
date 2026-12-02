@@ -288,6 +288,18 @@ body {
   letter-spacing: .02em;
 }
 
+/* external links (open in a new tab): small arrow after the label */
+.navbar .navbar-nav .nav-link[target="_blank"] .menu-text::after {
+  content: "\F144"; /* fallback for older browsers */
+  content: "\F144" / "(opens in a new tab)";  /* bootstrap icon: arrow-up-right */
+  font-family: "bootstrap-icons";
+  font-size: .55em;
+  margin-left: .35em;
+  vertical-align: .5em;
+  line-height: 1;
+  opacity: .75;
+}
+
 /* reading progress bar */
 .reading-progress {
   position: fixed;
