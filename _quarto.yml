@@ -5,6 +5,7 @@ project:
     - images/**
     - assets/**
     - effects.js
+    - chatdpg/index.html
 
 website:
   description: "Associate Professor at the Department of General Psychology, University of Padova. Neurodevelopmental conditions, human intelligence, meta-research and quantitative methods."
@@ -33,6 +34,9 @@ website:
         target: _blank
       - href: https://enricotoffalini.github.io/blog/
         text: Blog
+        target: _blank
+      - href: https://enricotoffalini.github.io/rubricaDPG/
+        text: rubricaDPG
         target: _blank
       - href: CV.qmd
         text: CV
